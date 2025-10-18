@@ -1,0 +1,5 @@
+src_ip,risk_score,category,country,data_class,purpose,model_version
+203.0.113.10,82,Lateral_Movement,BD,PII,read,ae_0.6_xgb_0.4
+198.51.100.42,37,Benign,EU,GEN,browse,ae_0.6_xgb_0.4
+203.0.113.77,65,Discovery,US,PII,read,ae_0.6_xgb_0.4
+203.0.113.55,72,Privilege_Escalation,US,PII,read,ae_0.6_xgb_0.4

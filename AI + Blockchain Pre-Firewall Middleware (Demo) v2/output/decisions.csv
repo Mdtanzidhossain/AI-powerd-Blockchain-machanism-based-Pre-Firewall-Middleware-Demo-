@@ -1,0 +1,5 @@
+src_ip,ip_family,risk_score,rep_score,category,country,data_class,final_action,enc_tier,policy_id
+203.0.113.10,203.0.113.0/24,82,8,Lateral_Movement,BD,PII,BLOCK,LOCKDOWN,BD_PII_read_v2
+198.51.100.42,198.51.100.0/24,37,44,Benign,EU,GEN,ALLOW,STD_ENCRYPT,EU_GEN_browse_v2
+203.0.113.77,203.0.113.0/24,65,71,Discovery,US,PII,QUARANTINE,MED_ENCRYPT,US_PII_read_v2
+203.0.113.55,203.0.113.0/24,72,60,Privilege_Escalation,US,PII,BLOCK,HIGH_ENCRYPT,US_PII_read_v2
